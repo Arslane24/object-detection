@@ -1,0 +1,1 @@
+def classify(image): pass
